@@ -1,5 +1,5 @@
 ---
-role: Inglés avanzado (C1)
+role: Inglés avanzado (B2)
 org: BNC Colombo Americano
 period: 2019 — 2022
 kind: education
