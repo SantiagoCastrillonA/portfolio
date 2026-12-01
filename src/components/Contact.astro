@@ -13,6 +13,7 @@ const turnstileSiteKey =
 
 const channels = [
   { label: t('contact.mail'), href: `mailto:${profile.email}`, text: profile.email },
+  { label: 'WhatsApp', href: profile.whatsapp.url, text: profile.whatsapp.handle },
   { label: 'LinkedIn', href: profile.linkedin.url, text: profile.linkedin.handle },
   { label: 'GitHub', href: profile.github.url, text: profile.github.handle },
 ];
@@ -54,6 +55,7 @@ const label = 'text-[0.9375rem] font-medium text-fg';
           ))
         }
       </ul>
+      <a href={profile.whatsapp.url} class="btn-ghost mt-2 self-start" target="_blank" rel="noopener">{t('contact.whatsapp')}</a>
     </div>
 
     <TerminalWindow

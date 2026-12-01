@@ -12,6 +12,10 @@ export const profile = {
     url: 'https://github.com/SantiagoCastrillonA',
     handle: '/SantiagoCastrillonA',
   },
+  whatsapp: {
+    url: 'https://wa.me/@sca3005',
+    handle: '@sca3005',
+  },
   location: { locality: 'Quindío', country: 'CO' },
 } as const;
 
