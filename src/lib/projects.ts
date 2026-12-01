@@ -9,4 +9,4 @@ export const PROJECT_CATEGORIES = ['web', 'business', 'ai'] as const;
 export type ProjectCategory = (typeof PROJECT_CATEGORIES)[number];
 
 /** Visual mini-previews rendered at the top of each card (see components/previews). */
-export const PROJECT_PREVIEWS = ['quiz', 'chat', 'bars', 'agent', 'migrate'] as const;
+export const PROJECT_PREVIEWS = ['quiz', 'chat', 'bars', 'agent', 'migrate', 'orders'] as const;

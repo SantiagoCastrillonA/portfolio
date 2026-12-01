@@ -24,7 +24,7 @@ test.describe('home', () => {
   test('filters projects by tag and keeps it in the URL', async ({ page }) => {
     await page.goto('/');
     const projects = page.locator('#proyectos [data-tags]');
-    await expect(projects).toHaveCount(5);
+    await expect(projects).toHaveCount(6);
 
     await page.getByRole('button', { name: 'Inteligencia artificial' }).click();
     await expect(page.getByRole('button', { name: 'Inteligencia artificial' })).toHaveAttribute('aria-pressed', 'true');
@@ -32,10 +32,10 @@ test.describe('home', () => {
     await expect(page).toHaveURL(/\?tag=ai/);
 
     await page.goto('/?tag=business');
-    await expect(projects.locator('visible=true')).toHaveCount(3);
+    await expect(projects.locator('visible=true')).toHaveCount(4);
 
     await page.getByRole('button', { name: 'Todos' }).click();
-    await expect(projects.locator('visible=true')).toHaveCount(5);
+    await expect(projects.locator('visible=true')).toHaveCount(6);
   });
 
   test('validates the contact form before sending', async ({ page }) => {

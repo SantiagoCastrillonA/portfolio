@@ -1,9 +1,9 @@
 ---
 title: Jóvenes creaTIvos practice platform
-client: Sofka · Jóvenes creaTIvos
-kind: client
+client: Personal project
+kind: personal
 status: live
-summary: A website where students in a 21-week programming course review every class with interactive examples and practice with exercises that are graded instantly.
+summary: "A website I built for my classes as a mentor in the Jóvenes creaTIvos programming course (Sofka): students review every class with interactive examples and practice with exercises that are graded instantly."
 highlights:
   - Hundreds of self-grading exercises, in 7 different formats
   - Every student has an account and their progress is saved

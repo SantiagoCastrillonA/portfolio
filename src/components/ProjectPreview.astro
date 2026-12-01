@@ -4,6 +4,7 @@ import AgentPreview from './previews/AgentPreview.astro';
 import BarsPreview from './previews/BarsPreview.astro';
 import ChatPreview from './previews/ChatPreview.astro';
 import MigratePreview from './previews/MigratePreview.astro';
+import OrdersPreview from './previews/OrdersPreview.astro';
 import QuizPreview from './previews/QuizPreview.astro';
 
 interface Props {
@@ -17,6 +18,7 @@ const previews = {
   bars: BarsPreview,
   agent: AgentPreview,
   migrate: MigratePreview,
+  orders: OrdersPreview,
 };
 
 const Preview = previews[Astro.props.preview];
