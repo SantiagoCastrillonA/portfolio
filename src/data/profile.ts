@@ -5,8 +5,8 @@ export const profile = {
   fullName: 'Santiago Castrillón Arbeláez',
   email: 'santiago.castrillon.ar@gmail.com',
   linkedin: {
-    url: 'https://www.linkedin.com/in/santiago-castrillón-arbelaez-0b0906430',
-    handle: '/santiago-castrillón-arbelaez',
+    url: 'https://www.linkedin.com/in/santiago-castrillon-dev',
+    handle: '/santiago-castrillon-dev',
   },
   github: {
     url: 'https://github.com/SantiagoCastrillonA',

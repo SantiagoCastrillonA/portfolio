@@ -6,7 +6,7 @@ Portafolio de servicios de **Santiago Castrillón Arbeláez**, desarrollador ful
 
 - **Producción:** https://portfolio.scastrillon.workers.dev (provisional, hasta tener dominio propio)
 - **Diseño base:** mockup "Portfolio Santiago Castrillón" (escritorio 1280 px y móvil 390 px)
-- **Contacto:** santiago.castrillon.ar@gmail.com · [LinkedIn](https://www.linkedin.com/in/santiago-castrillón-arbelaez-0b0906430) · [GitHub](https://github.com/SantiagoCastrillonA)
+- **Contacto:** santiago.castrillon.ar@gmail.com · [LinkedIn](https://www.linkedin.com/in/santiago-castrillon-dev) · [GitHub](https://github.com/SantiagoCastrillonA)
 
 ## Qué incluye
 
